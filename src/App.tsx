@@ -36,7 +36,7 @@ type Project = {
   status: 'LIVE' | 'OPEN SOURCE' | 'CONCEPT'; shot?: string;
 };
 const projects: Project[] = [
-  { name: 'OmniRep', services: ['web', 'ui', 'ai'], eyebrow: 'WEB3 · DIGITAL IDENTITY', subtitle: 'Omnichain Reputation Passport', desc: 'Converts activity from multiple testnet wallets into a transparent, explainable and portable on-chain reputation passport.', focus: 'Multi-wallet linking, cross-chain evidence, deterministic scoring, proof verification and on-chain attestations.', stack: 'React · TypeScript · Ethereum Sepolia · Base Sepolia', repo: 'https://github.com/Sanjeevakumarnani/OmniRep-PS64-INNOBLOCK', live: 'https://omni-rep-ps-64-innoblock.vercel.app/', tone: 'omni', icon: Fingerprint, status: 'LIVE' },
+  { name: 'OmniRep', services: ['web', 'ui', 'ai'], eyebrow: 'WEB3 · DIGITAL IDENTITY', subtitle: 'Omnichain Reputation Passport', desc: 'Converts activity from multiple testnet wallets into a transparent, explainable and portable on-chain reputation passport.', focus: 'Multi-wallet linking, cross-chain evidence, deterministic scoring, proof verification and on-chain attestations.', stack: 'React · TypeScript · Ethereum Sepolia · Base Sepolia', repo: 'https://github.com/Sanjeevakumarnani/OmniRep-PS64-INNOBLOCK', live: 'https://omni-rep-ps-64-innoblock.vercel.app/', tone: 'omni', icon: Fingerprint, status: 'LIVE', shot: '/images/projects/omnirep.jpg' },
   { name: 'CrisisOps', services: ['web', 'ai'], eyebrow: 'CIVIC TECH · DISASTER RESPONSE', subtitle: 'Disaster Response Memory Engine', desc: 'A persistent operational memory for emergency response, connecting affected people, needs, resources, responders and local constraints — with live public signals from Open-Meteo, IMD, USGS and GDACS. Live demo currently suspended on Render.', focus: 'Provenance-aware operational data, live public signals, CSV import and memory-backed response-plan review.', stack: 'Python · FastAPI · SQLite · Hindsight', repo: 'https://github.com/Sanjeevakumarnani/CrisisOps', tone: 'crisis', icon: RadioTower, status: 'OPEN SOURCE' },
   { name: 'EngramOps', services: ['ai', 'web'], eyebrow: 'ENGINEERING MEMORY · AI', subtitle: 'Failure & Decision Memory', desc: 'A Hindsight-powered memory layer for engineering teams. It turns incidents, changes, root causes, attempted fixes, outcomes and lessons into durable memory, then recalls relevant experience when a change is proposed.', focus: 'Structured incident records, CSV import, historical recall and human-reviewed change-risk analysis.', stack: 'Python · FastAPI · SQLite · Hindsight · Docker', repo: 'https://github.com/Sanjeevakumarnani/EngramOps', tone: 'engram', icon: BrainCircuit, status: 'OPEN SOURCE' },
   { name: 'PulseGuard', services: ['ai', 'web'], eyebrow: 'HEALTH TECH · IBM Z DATATHON 2026', subtitle: 'Hospital Supply Early-Warning', desc: 'Explainable hospital supply shortage early-warning system, built for the IBM Z Datathon 2026.', focus: 'Explainable shortage signals for hospital supply planning.', stack: 'Python · Data systems · IBM Z Datathon 2026', repo: 'https://github.com/Sanjeevakumarnani/PulseGuard-Z-Datathon-2026', tone: 'pulse', icon: ShieldCheck, status: 'OPEN SOURCE' },
@@ -81,16 +81,16 @@ const abilitySkills: [string, string][] = [['Web Development', '90'], ['App Deve
 /* ------------------------------------------------------------------ */
 type GalleryPhoto = { src: string; w: number; h: number; caption: string; year: string; alt: string };
 const gallery: GalleryPhoto[] = [
-  { src: '/images/gallery/hero-smile.jpg', w: 1080, h: 1080, caption: 'Golden-hour smile', year: '2024', alt: 'Sanjeeva smiling at sunset in a striped shirt' },
-  { src: '/images/gallery/geethanjali-2026.jpg', w: 900, h: 1600, caption: 'Geethanjali College — CSE / AIML', year: '2026', alt: 'Sanjeeva standing at Geethanjali College of Engineering and Technology, CSE and AIML banners behind him' },
-  { src: '/images/gallery/bw-thinking.jpg', w: 1391, h: 1400, caption: 'Thinking it over', year: '2024', alt: 'Black-and-white photo of Sanjeeva leaning on a wall, thinking, hills and a field behind him' },
-  { src: '/images/gallery/back-view-hills.jpg', w: 1200, h: 1600, caption: 'Looking ahead', year: '2024', alt: 'Sanjeeva from behind in a white shirt, arms on a wall, looking out over green hills' },
-  { src: '/images/gallery/black-sitting.jpg', w: 1541, h: 1541, caption: 'Campus, in black', year: '2024', alt: 'Sanjeeva in a black outfit sitting on a wall on campus, college ID lanyard on' },
-  { src: '/images/gallery/scooter-sunset.jpg', w: 1600, h: 1067, caption: 'Sunset ride', year: '2024', alt: 'Sanjeeva on his scooter at a pink sunset' },
-  { src: '/images/gallery/arms-crossed.jpg', w: 1200, h: 1600, caption: 'Ready for the next build', year: '2024', alt: 'Sanjeeva arms crossed in a dark patterned shirt, field behind him' },
-  { src: '/images/gallery/field-black.jpg', w: 1600, h: 900, caption: 'Field notes', year: '2024', alt: 'Sanjeeva in black standing in a field with hills behind him' },
-  { src: '/images/gallery/silence-strength.jpg', w: 1600, h: 1600, caption: 'In the silence, find strength', year: '2023', alt: 'Black-and-white portrait with the words: In the silence, find strength; in the calm, find peace' },
-  { src: '/images/gallery/denim-jacket.jpg', w: 1200, h: 1600, caption: 'Denim days', year: '2023', alt: 'Sanjeeva in a denim jacket and clear glasses under a cloudy sky' },
+  { src: '/images/gallery/hero-smile.jpg?v=2', w: 1080, h: 1080, caption: 'Golden-hour smile', year: '2024', alt: 'Sanjeeva smiling at sunset in a striped shirt' },
+  { src: '/images/gallery/geethanjali-2026.jpg?v=2', w: 900, h: 1600, caption: 'Geethanjali College — CSE / AIML', year: '2026', alt: 'Sanjeeva standing at Geethanjali College of Engineering and Technology, CSE and AIML banners behind him' },
+  { src: '/images/gallery/bw-thinking.jpg?v=2', w: 1391, h: 1400, caption: 'Thinking it over', year: '2024', alt: 'Black-and-white photo of Sanjeeva leaning on a wall, thinking, hills and a field behind him' },
+  { src: '/images/gallery/back-view-hills.jpg?v=2', w: 1200, h: 1600, caption: 'Looking ahead', year: '2024', alt: 'Sanjeeva from behind in a white shirt, arms on a wall, looking out over green hills' },
+  { src: '/images/gallery/black-sitting.jpg?v=2', w: 1541, h: 1541, caption: 'Campus, in black', year: '2024', alt: 'Sanjeeva in a black outfit sitting on a wall on campus, college ID lanyard on' },
+  { src: '/images/gallery/scooter-sunset.jpg?v=2', w: 1600, h: 1067, caption: 'Sunset ride', year: '2024', alt: 'Sanjeeva on his scooter at a pink sunset' },
+  { src: '/images/gallery/arms-crossed.jpg?v=2', w: 1200, h: 1600, caption: 'Ready for the next build', year: '2024', alt: 'Sanjeeva arms crossed in a dark patterned shirt, field behind him' },
+  { src: '/images/gallery/field-black.jpg?v=2', w: 1600, h: 900, caption: 'Field notes', year: '2024', alt: 'Sanjeeva in black standing in a field with hills behind him' },
+  { src: '/images/gallery/silence-strength.jpg?v=2', w: 1600, h: 1600, caption: 'In the silence, find strength', year: '2023', alt: 'Black-and-white portrait with the words: In the silence, find strength; in the calm, find peace' },
+  { src: '/images/gallery/denim-jacket.jpg?v=2', w: 1200, h: 1600, caption: 'Denim days', year: '2023', alt: 'Sanjeeva in a denim jacket and clear glasses under a cloudy sky' },
 ];
 
 /* Reveal-on-scroll wrapper — IntersectionObserver, no extra dependency. */
@@ -323,11 +323,11 @@ export default function App() {
         </div>
         <div className="hero-portrait ken-burns">
           {!videoFailed && (
-            <video className={`hero-video${videoReady ? ' is-ready' : ''}`} autoPlay={ !reducedMotion } muted loop playsInline preload="metadata" poster="/images/gallery/hero-smile.jpg" aria-label="Showreel: Sanjeeva walking in the studio" onCanPlay={() => setVideoReady(true)} onError={() => { setVideoFailed(true); setVideoReady(false); }}>
-              <source src="/videos/hero-walk-portfolio-portrait.mp4" type="video/mp4" />
+            <video className={`hero-video${videoReady ? ' is-ready' : ''}`} autoPlay={ !reducedMotion } muted loop playsInline preload="metadata" poster="/images/gallery/hero-smile.jpg?v=2" aria-label="Showreel: Sanjeeva walking in the studio" onCanPlay={() => setVideoReady(true)} onError={() => { setVideoFailed(true); setVideoReady(false); }}>
+              <source src="/videos/hero-walk-portfolio-portrait.mp4?v=2" type="video/mp4" />
             </video>
           )}
-          <img className={videoReady && !videoFailed ? 'is-video-ready' : ''} src="/images/gallery/hero-smile.jpg" width={1080} height={1080} alt="Portrait of Sanjeeva Kumar smiling at sunset" />
+          <img className={videoReady && !videoFailed ? 'is-video-ready' : ''} src="/images/gallery/hero-smile.jpg?v=2" width={1080} height={1080} alt="Portrait of Sanjeeva Kumar smiling at sunset" />
           <button className="ability-tab" onClick={() => setAbility(true)}>My ability card <ArrowUpRight size={15} /></button>
         </div>
         <div className="hero-bottom-note"><span>AVAILABLE FOR WORK</span><span>HYDERABAD, INDIA · REMOTE-FIRST</span><button onClick={() => go('doors')}>SCROLL TO EXPLORE ↓</button></div>
@@ -352,11 +352,11 @@ export default function App() {
               <p>Recent work includes OmniRep, a portable on-chain reputation passport; CrisisOps, a disaster-response memory engine; and EngramOps, which brings engineering lessons back into future decisions.</p>
               <div className="about-photos">
                 <figure className="about-photo-geethanjali">
-                  <img src="/images/gallery/geethanjali-2026.jpg" width={900} height={1600} loading="lazy" alt="Sanjeeva at Geethanjali College of Engineering and Technology, 2026" />
+                  <img src="/images/gallery/geethanjali-2026.jpg?v=2" width={900} height={1600} loading="lazy" alt="Sanjeeva at Geethanjali College of Engineering and Technology, 2026" />
                   <figcaption>Geethanjali College · CSE / AIML · 2026</figcaption>
                 </figure>
                 <figure>
-                  <img src="/images/gallery/denim-jacket.jpg" width={1200} height={1600} loading="lazy" alt="Sanjeeva in a denim jacket under a cloudy sky" />
+                  <img src="/images/gallery/denim-jacket.jpg?v=2" width={1200} height={1600} loading="lazy" alt="Sanjeeva in a denim jacket under a cloudy sky" />
                   <figcaption>Denim days · 2023</figcaption>
                 </figure>
               </div>
@@ -425,7 +425,7 @@ export default function App() {
                     <span className="project-status">{p.status}</span>
                     <span className="monitor-screen">
                       {p.shot ? (
-                        <img className="project-shot" src={p.shot} width={1280} height={900} loading="lazy" alt={`${p.name} — screenshot of the live site`} />
+                        <img className="project-shot" src={p.shot} width={1280} height={610} loading="lazy" alt={`${p.name} — screenshot of the live site`} />
                       ) : (
                         <>
                           <span className="monitor-top"><i /><i /><i /><span>{p.name.toLowerCase()}.app</span></span>
@@ -556,7 +556,7 @@ export default function App() {
 
       {/* ---------- QUOTE — full-bleed, the words stay legible ---------- */}
       <section className="quote-section" aria-label="A note to self">
-        <img src="/images/gallery/silence-strength.jpg" width={1600} height={1600} loading="lazy" alt="Black-and-white portrait with the words: In the silence, find strength; in the calm, find peace" />
+        <img src="/images/gallery/silence-strength.jpg?v=2" width={1600} height={1600} loading="lazy" alt="Black-and-white portrait with the words: In the silence, find strength; in the calm, find peace" />
         <p className="quote-caption">2023 · A NOTE TO SELF — CARRIED INTO EVERY BUILD SINCE</p>
       </section>
 
@@ -654,7 +654,7 @@ export default function App() {
             <div className={`ability-card ${abilityFlipped ? 'flipped' : ''}`} style={{ transform: `perspective(1000px) rotateX(${cardTilt.x}deg) rotateY(${cardTilt.y}deg)` }}>
               <div className="gold-frame">
                 <div className="card-ribbon">SUGURU SANJEEVA KUMAR</div>
-                <div className="card-art"><img src="/images/gallery/arms-crossed.jpg" width={1200} height={1600} alt="Sanjeeva Kumar, arms crossed" /><div className="holo-glare" /></div>
+                <div className="card-art"><img src="/images/gallery/arms-crossed.jpg?v=2" width={1200} height={1600} alt="Sanjeeva Kumar, arms crossed" /><div className="holo-glare" /></div>
                 <div className="card-stats">{abilitySkills.map(([k, v]) => (<div key={k}><span>{k}</span><b>{v}</b><i><em style={{ width: `${v}%` }} /></i></div>))}</div>
                 <div className="card-foot"><span><small>LOCATION</small>HYDERABAD, IN</span><span><small>WORKS</small>REMOTELY</span><span><small>STATUS</small>OPEN TO WORK</span></div>
               </div>
@@ -701,8 +701,8 @@ export default function App() {
             <button className="modal-close" onClick={() => setShowreel(false)} aria-label="Close showreel"><X size={16} /></button>
             <small className="eyebrow">SHOWREEL · 10 SECONDS</small>
             <h3>The walk-in.</h3>
-            <video controls autoPlay muted loop playsInline poster="/images/gallery/hero-smile.jpg">
-              <source src="/videos/hero-walk-portfolio-portrait.mp4" type="video/mp4" />
+            <video controls autoPlay muted loop playsInline poster="/images/gallery/hero-smile.jpg?v=2">
+              <source src="/videos/hero-walk-portfolio-portrait.mp4?v=2" type="video/mp4" />
             </video>
             <p>Shot in the studio — the same walk that opens this portfolio. Full project reels are coming soon; for now, the work speaks in the doors above.</p>
           </div>
