@@ -351,7 +351,7 @@ export default function App() {
               <p>I work across backend and web development, mobile applications, AI-enabled workflows, cloud infrastructure and cybersecurity. I like understanding how the whole system works — not only the screen that people see.</p>
               <p>Recent work includes OmniRep, a portable on-chain reputation passport; CrisisOps, a disaster-response memory engine; and EngramOps, which brings engineering lessons back into future decisions.</p>
               <div className="about-photos">
-                <figure>
+                <figure className="about-photo-geethanjali">
                   <img src="/images/gallery/geethanjali-2026.jpg" width={900} height={1600} loading="lazy" alt="Sanjeeva at Geethanjali College of Engineering and Technology, 2026" />
                   <figcaption>Geethanjali College · CSE / AIML · 2026</figcaption>
                 </figure>

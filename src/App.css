@@ -263,6 +263,7 @@
 .about-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
 .about-photos figure{margin:0;border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
 .about-photos img{width:100%;height:280px;object-fit:cover;object-position:center 22%;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.about-photos .about-photo-geethanjali img{height:360px;object-position:center 55%}
 .about-photos figure:hover img{transform:scale(1.05)}
 .about-photos figcaption{padding:12px 14px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
@@ -297,6 +298,7 @@
 @media(max-width:700px){
   .about-photos{grid-template-columns:1fr}
   .about-photos img{height:240px}
+  .about-photos .about-photo-geethanjali img{height:320px;object-position:center 45%}
   .gallery-section{padding:70px 0 70px 22px}
   .film-frame img{height:320px}
   .quote-section img{max-height:70vh}
