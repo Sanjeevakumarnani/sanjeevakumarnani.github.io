@@ -46,7 +46,7 @@ export default function Contact() {
           <div className="contact-links">
             <a href="mailto:ssksanjeevakumar198@gmail.com"><Mail size={17} /> ssksanjeevakumar198@gmail.com</a>
             <a href="tel:+919542080501"><Phone size={17} /> +91 9542080501</a>
-            <a href="https://www.linkedin.com/in/sanjeevakumarnani/" target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={14} /></a>
+            <a href="https://www.linkedin.com/in/ssksanjeevakumar" target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={14} /></a>
             <a href="https://github.com/Sanjeevakumarnani" target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={14} /></a>
           </div>
         </div>

@@ -49,7 +49,7 @@ export default function Posts() {
           <span className="linkedin-live"><i /> PUBLIC ACTIVITY</span>
           <strong>Selected projects, competitions and learning milestones.</strong>
         </div>
-        <a href="https://www.linkedin.com/in/sanjeevakumarnani/" target="_blank" rel="noreferrer">Open LinkedIn <ArrowUpRight size={16}/></a>
+        <a href="https://www.linkedin.com/in/ssksanjeevakumar" target="_blank" rel="noreferrer">Open LinkedIn <ArrowUpRight size={16}/></a>
       </div>
 
       <div className="posts-grid">

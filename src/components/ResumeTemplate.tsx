@@ -21,7 +21,7 @@ const ResumeTemplate = React.forwardRef<HTMLDivElement>((_, ref) => {
             <p>+91 9542080501</p>
             <p>ssksanjeevakumar198@gmail.com</p>
             <p>github.com/Sanjeevakumarnani</p>
-            <p>linkedin.com/in/sanjeevakumarnani</p>
+            <p>linkedin.com/in/ssksanjeevakumar</p>
           </div>
         </section>
 
