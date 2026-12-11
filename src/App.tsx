@@ -536,7 +536,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* ---------- MOMENTS / JOURNEY — cinematic photo filmstrip, 2023-2026 ---------- */}
+      {/* ---------- MOMENTS / JOURNEY — photo grid, 2023-2026 ---------- */}
       <section className="gallery-section" id="moments">
         <Reveal>
           <p className="eyebrow">05 / MOMENTS · 2023 — 2026</p>
@@ -551,7 +551,7 @@ export default function App() {
             </figure>
           ))}
         </div>
-        <p className="film-hint">SCROLL THE FILMSTRIP → · HOVER A FRAME TO ZOOM</p>
+        <p className="film-hint">HOVER A FRAME TO ZOOM</p>
       </section>
 
       {/* ---------- QUOTE — full-bleed, the words stay legible ---------- */}
