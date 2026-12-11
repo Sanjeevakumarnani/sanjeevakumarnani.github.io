@@ -79,7 +79,7 @@ const abilitySkills: [string, string][] = [['Web Development', '90'], ['App Deve
 /* PHOTO GALLERY — Sanjeeva's own photos, uploaded 11 Dec 2026.        */
 /* 10 unique images (2 duplicates in the upload were dropped).          */
 /* ------------------------------------------------------------------ */
-type GalleryPhoto = { src: string; w: number; h: number; caption: string; year: string; alt: string };
+type GalleryPhoto = { src: string; w: number; h: number; caption: string; year: string; alt: string; contain?: boolean };
 const gallery: GalleryPhoto[] = [
   { src: '/images/gallery/hero-smile.jpg?v=2', w: 1080, h: 1080, caption: 'Golden-hour smile', year: '2024', alt: 'Sanjeeva smiling at sunset in a striped shirt' },
   { src: '/images/gallery/geethanjali-2026.jpg?v=2', w: 900, h: 1600, caption: 'Geethanjali College — CSE / AIML', year: '2026', alt: 'Sanjeeva standing at Geethanjali College of Engineering and Technology, CSE and AIML banners behind him' },
@@ -89,7 +89,7 @@ const gallery: GalleryPhoto[] = [
   { src: '/images/gallery/scooter-sunset.jpg?v=2', w: 1600, h: 1067, caption: 'Sunset ride', year: '2024', alt: 'Sanjeeva on his scooter at a pink sunset' },
   { src: '/images/gallery/arms-crossed.jpg?v=2', w: 1200, h: 1600, caption: 'Ready for the next build', year: '2024', alt: 'Sanjeeva arms crossed in a dark patterned shirt, field behind him' },
   { src: '/images/gallery/field-black.jpg?v=2', w: 1600, h: 900, caption: 'Field notes', year: '2024', alt: 'Sanjeeva in black standing in a field with hills behind him' },
-  { src: '/images/gallery/silence-strength.jpg?v=2', w: 1600, h: 1600, caption: 'In the silence, find strength', year: '2023', alt: 'Black-and-white portrait with the words: In the silence, find strength; in the calm, find peace' },
+  { src: '/images/gallery/silence-strength.jpg?v=2', w: 1600, h: 1600, caption: 'In the silence, find strength', year: '2023', alt: 'Black-and-white portrait with the words: In the silence, find strength; in the calm, find peace', contain: true },
   { src: '/images/gallery/denim-jacket.jpg?v=2', w: 1200, h: 1600, caption: 'Denim days', year: '2023', alt: 'Sanjeeva in a denim jacket and clear glasses under a cloudy sky' },
 ];
 
@@ -545,7 +545,7 @@ export default function App() {
         </Reveal>
         <div className="filmstrip" role="list" aria-label="Photo gallery">
           {gallery.map((g) => (
-            <figure className="film-frame" role="listitem" key={g.src}>
+            <figure className={g.contain ? 'film-frame contain' : 'film-frame'} role="listitem" key={g.src}>
               <img src={g.src} width={g.w} height={g.h} loading="lazy" alt={g.alt} />
               <figcaption><strong>{g.caption}</strong><span>{g.year}</span></figcaption>
             </figure>

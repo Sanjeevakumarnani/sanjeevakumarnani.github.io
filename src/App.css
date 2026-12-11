@@ -280,6 +280,7 @@
 .film-frame figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 16px}
 .film-frame figcaption strong{font:700 15px var(--display)}
 .film-frame figcaption span{font:10px var(--mono);letter-spacing:.1em;color:#b58a3a}
+.film-frame.contain img{object-fit:contain}
 .film-hint{font:9px var(--mono);letter-spacing:.16em;color:var(--muted);margin:6px 0 0}
 
 /* Quote — full-bleed, image text stays legible (no overlay over the words) */
