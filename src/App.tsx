@@ -349,7 +349,8 @@ export default function App() {
             <div className="about-lead">
               <p>I am a Computer Science Engineering student at Geethanjali College of Engineering and Technology, continuing after a Diploma in Computer Science Engineering.</p>
               <p>I work across backend and web development, mobile applications, AI-enabled workflows, cloud infrastructure and cybersecurity. I like understanding how the whole system works — not only the screen that people see.</p>
-              <p>Recent work includes OmniRep, a portable on-chain reputation passport; CrisisOps, a disaster-response memory engine; and EngramOps, which brings engineering lessons back into future decisions.</p>
+              <p>Recent work includes OmniRep, a portable on-chain reputation passport; CrisisOps, a disaster-response memory engine; and EngramOps, which brings engineering lessons back into future decisions. That work has been recognised too — a Top 10 finish among 4,000+ ideas at HiDeathon 2025.</p>
+              <p>Alongside building, I interned with SocioSports at ViranAI Solutions and earlier worked in EDP at Varun Motors. Outside code, I create Telugu vertical videos as @ssk_the_ai — emotional stories made to be shared.</p>
               <div className="about-photos">
                 <figure className="about-photo-geethanjali">
                   <img src="/images/gallery/geethanjali-2026.jpg?v=2" width={900} height={1600} loading="lazy" alt="Sanjeeva at Geethanjali College of Engineering and Technology, 2026" />
